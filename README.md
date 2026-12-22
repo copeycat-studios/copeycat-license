@@ -57,7 +57,13 @@ The offline check validates notice fields and compares the terms with the bundle
 
 ## Badge gallery
 
-[![Plum badge](assets/ccl.svg)](assets/ccl.svg) [![Dark badge](assets/ccl-dark.svg)](assets/ccl-dark.svg) [![Light badge](assets/ccl-light.svg)](assets/ccl-light.svg)
+| Style | Preview | Files |
+| --- | --- | --- |
+| Plum | ![Plum CCL 1.0](assets/ccl.svg) | [SVG](assets/ccl.svg) · [PNG](assets/ccl-plum.png) |
+| Dark | ![Dark CCL 1.0](assets/ccl-dark.svg) | [SVG](assets/ccl-dark.svg) · [PNG](assets/ccl-dark.png) |
+| Light | ![Light CCL 1.0](assets/ccl-light.svg) | [SVG](assets/ccl-light.svg) · [PNG](assets/ccl-light.png) |
+
+[Copy Markdown or download badges](https://copeycat.com/licenses/#badges)
 
 Use one badge alongside the matching license file. It identifies the license only.
 
