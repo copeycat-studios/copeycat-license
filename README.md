@@ -20,10 +20,11 @@ The full text governs. Check third-party licenses and get legal advice before ad
 
 ## Generate locally
 
-Run directly from the official GitHub repository with npm and Git installed.
+With Node.js 22.1+ and Git installed, clone the CLI outside your project and run it from the directory that needs a license.
 
 ```sh
-npx --yes github:copeycat-studios/copeycat-license init
+git clone https://github.com/copeycat-studios/copeycat-license.git ../copeycat-license
+node ../copeycat-license/cli.mjs init
 ```
 
 Once version 1.0.0 is published to npm, the registry commands are
