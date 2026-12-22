@@ -1,23 +1,39 @@
 {
   "name": "create-ccl",
-  "version": "1.0.0-rc.1",
+  "version": "1.0.0",
   "description": "Generate and check CopeyCat License 1.0 notices offline",
-  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/copeycat-studios/copeycat-license.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "keywords": [
+    "copeycat",
+    "license",
+    "ccl",
+    "cli",
+    "source-available"
+  ],
   "license": "SEE LICENSE IN LICENSE.md",
   "bin": {
     "create-ccl": "cli.mjs"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=22.1.0"
   },
   "files": [
     "cli.mjs",
     "CCL-1.0.txt",
-    "assets",
+    "assets/*.svg",
+    "assets/ccl.png",
     "LICENSE.md"
   ],
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "prepublishOnly": "node --test"
   },
   "homepage": "https://copeycat.com/licenses/"
 }

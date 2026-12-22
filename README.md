@@ -20,6 +20,20 @@ The full text governs. Check third-party licenses and get legal advice before ad
 
 ## Generate locally
 
+Run directly from the official GitHub repository with npm and Git installed.
+
+```sh
+npx --yes github:copeycat-studios/copeycat-license init
+```
+
+Once version 1.0.0 is published to npm, the registry commands are
+
+```sh
+npx create-ccl
+npx create-ccl verify LICENSE.txt
+npx create-ccl badge
+```
+
 Use Node.js 22.1 or newer. Download the repository, extract it and open a terminal in your project directory. Replace the path with the actual location of the extracted CLI.
 
 ```sh
@@ -52,4 +66,4 @@ Use one badge alongside the matching license file. It identifies the license onl
 
 ## Development
 
-Run `node --test` from this repository. The CLI is a release candidate. No npm installation is required. See [distribution permissions](LICENSE.md) for the template, tools and artwork.
+Run `node --test` from this repository. No npm installation is required for the downloaded CLI. See [distribution permissions](LICENSE.md) for the template, tools and artwork.

@@ -27,7 +27,7 @@ function verify(file){
  console.log('CCL 1.0 text matches. Project URL and ownership have not been verified.')
 }
 async function main(){
- const [cmd,...args]=process.argv.slice(2)
+ const [cmd=process.stdin.isTTY?'init':'--help',...args]=process.argv.slice(2)
  if(cmd==='verify'&&args.length<=1)return verify(args[0]||'LICENSE.txt')
  if(cmd==='badge'&&!args.length){
   copyFileSync(new URL('./assets/ccl.svg',import.meta.url),'ccl.svg',constants.COPYFILE_EXCL)
